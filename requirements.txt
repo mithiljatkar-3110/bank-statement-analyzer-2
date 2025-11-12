@@ -1,0 +1,13 @@
+flask
+python-dotenv
+pandas
+plotly
+mysql-connector-python
+pillow
+boto3
+google-generativeai
+streamlit
+werkzeug
+matplotlib
+
+
